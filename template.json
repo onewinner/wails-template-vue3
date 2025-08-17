@@ -1,0 +1,9 @@
+{
+  "name": "Wails Template Vue3",
+  "shortname": "wails-vue3-template",
+  "author": "onewinner",
+  "description": "A modern desktop application template built with Wails + Vue3 + TypeScript + Pinia + TailwindCSS + DaisyUI",
+  "helpurl": "https://github.com/onewinner/wails-template-vue3",
+  "tags": ["vue3", "typescript", "pinia", "tailwindcss", "daisyui", "desktop"],
+  "minimumwailsversion": "2.0.0"
+}
